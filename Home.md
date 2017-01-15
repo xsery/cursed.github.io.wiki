@@ -2,6 +2,9 @@ Welcome to Cursed game wiki!
 
 Cursed is based on the infinity run concept where the player walk throught obstacles and gathering items. The concept originated in May 2013 but received a sudden rise in popularity in early 2014. It was criticized for its level of difficulty and alleged plagiarism in graphics and game mechanics, while other reviewers found it addictive. At the end of January 2014, it was the most downloaded free game in the iOS App Store. During this period, its developer claimed that Flappy Bird was earning $50,000 a day from in-app advertisements as well as sales.
 
+The character inspiration from anime is  young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service. She is thirteen-year-old trainee witch Kiki leaves home with her familiar spirit, a talking black cat named Jiji. She flies on her broomstick to the port city of Koriko. 
+
+
 Cursed creators:
 * Francisca Augusto - Developer / Game Designer
 * Hanna Pinheiro - Designer
